@@ -1,5 +1,8 @@
 # Học tiếng Anh cho trẻ em: bộ hướng dẫn thực hành
 
+> **English summary**
+> This repository is a practical guide for Vietnamese teachers, parents, and facilitators supporting English learning for children aged approximately 3–11. It includes age-aware goals, lesson design, vocabulary and four-skill activities, sample lesson plans, progress assessment, inclusion, family partnership, and safety guidance. The new advanced section adds ten standalone chapters on diagnostic assessment, flexible grouping, differentiation and scaffolding, task/project-based learning, formative feedback, systematic reading, writing development, family collaboration, digital safety, eight-week curriculum mapping, and safe support/referral practices. Examples are designed for adaptable use in Vietnamese classrooms and homes; illustrative figures are identified as such.
+
 Bộ tài liệu này dành cho giáo viên, phụ huynh và người tổ chức hoạt động tiếng Anh cho trẻ khoảng 3–11 tuổi. Nội dung tập trung vào những việc có thể áp dụng ngay: đặt mục tiêu theo độ tuổi, tổ chức buổi học ngắn, dạy từ trong ngữ cảnh, luyện đủ bốn kỹ năng, chơi an toàn, theo dõi tiến bộ và phối hợp với gia đình. Các ví dụ tiếng Anh ngắn trong tài liệu được viết cho mục đích minh họa, đi kèm nghĩa tiếng Việt; lời bài hát là lời mới, không trích tác phẩm có bản quyền.
 
 ## Cách dùng
@@ -73,3 +76,19 @@ Một phụ huynh muốn giúp bé 4 tuổi nghe tên màu và chọn màu khi t
 - **Chia sẻ ảnh/ghi âm/bảng theo dõi tùy tiện:** chỉ làm theo quy trình và đồng ý phù hợp của cơ sở/gia đình; giữ dữ liệu kín.
 
 Khi một hoạt động không hiệu quả, xem lại độ khó, hướng dẫn, tiếng ồn và cơ hội tham gia trước khi kết luận trẻ thiếu cố gắng.
+
+
+## Mục lục phần nâng cao
+
+Các chương sau bổ sung công cụ chuyên sâu; dùng linh hoạt theo nhu cầu, không thay thế đánh giá chuyên môn hay quy trình bảo vệ trẻ của cơ sở.
+
+- [21. Đánh giá đầu vào và nhóm linh hoạt](tai-lieu/nang-cao/21-danh-gia-dau-vao-va-nhom-linh-hoat.md) — nhiệm vụ nghe/nói/đọc/viết, hồ sơ xuất phát và nhóm tạm thời dựa trên bằng chứng.
+- [22. Phân hóa, giàn giáo và UDL](tai-lieu/nang-cao/22-phan-hoa-va-gian-giao.md) — nhiều lối tiếp cận và phản hồi cho lớp đa trình độ, không ép trẻ nói.
+- [23. Dạy học theo nhiệm vụ và dự án nhỏ](tai-lieu/nang-cao/23-day-hoc-theo-nhiem-vu-va-du-an-nho.md) — thiết kế sản phẩm có ý nghĩa, tích hợp bốn kỹ năng và rubric.
+- [24. Đánh giá thường xuyên và phản hồi](tai-lieu/nang-cao/24-danh-gia-thuong-xuyen-va-phan-hoi.md) — truy hồi, phản hồi an toàn và điều chỉnh bước dạy tiếp theo.
+- [25. Phát triển kỹ năng đọc có hệ thống](tai-lieu/nang-cao/25-phat-trien-ky-nang-doc-co-he-thong.md) — âm vị, giải mã, lưu loát và hiểu văn bản trong bối cảnh EFL.
+- [26. Lộ trình viết từ ý tưởng đến đoạn](tai-lieu/nang-cao/26-lo-trinh-viet-tu-cau-den-doan.md) — mô hình hóa, viết có hướng dẫn, phản hồi và tự rà soát.
+- [27. Phối hợp gia đình không gây áp lực](tai-lieu/nang-cao/27-phoi-hop-gia-dinh-khong-gay-ap-luc.md) — hoạt động tại nhà ngắn, mẫu trao đổi và cách thích ứng nguồn lực.
+- [28. Học liệu số và an toàn dữ liệu trẻ](tai-lieu/nang-cao/28-hoc-lieu-so-va-an-toan-du-lieu-tre.md) — chọn công cụ, bảo vệ riêng tư và phương án offline.
+- [29. Lập bản đồ chương trình 8 tuần](tai-lieu/nang-cao/29-lap-ban-do-chuong-trinh-8-tuan.md) — ôn cách quãng, tích hợp kỹ năng và bảng theo dõi tiến độ.
+- [30. Thiết kế hỗ trợ và chuyển tuyến an toàn](tai-lieu/nang-cao/30-thiet-ke-ho-tro-va-chuyen-tuyen-an-toan.md) — quan sát rào cản, thử điều chỉnh, trao đổi kín và ranh giới vai trò giáo viên.
